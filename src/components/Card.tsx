@@ -1,32 +1,34 @@
 import React, { type ReactNode } from 'react'
 
-type ContentCardType = {
+export type ContentCardProps = {
     icon : ReactNode;
-    title : string;
+    secondary_title : string;
     description : string;
 }
 
-type CardType = {
-    icon : string;
-    title : string; 
-    content : ContentCardType
+export type CardProps = {
+    primary_title : string; 
+    bg_color : string;
+    contents : ContentCardProps[]
 }
 
 
-const Card = ({icon, title, content} : CardType) => {
+const Card = ({primary_title, contents, bg_color} : CardProps) => {
     return (
-        <div className='bg-amber-200 rounded-sm shadow-md p-4'>
-            <h2 className='text-3xl text-amber-900 space-x-2 mb-2'>
-                <span>{icon}</span>
-                {title}
-            </h2>
-
-            <div className='flex gap-4'>
-                <div className='bg-amber-100 p-2 text-amber-700 rounded'>{icon}</div>
-                <div className='flex flex-col gap-1'>
-                    <span className='font-bold text-gray-800'>{content.title}</span>
-                    <span className='text-gray-600'>{content.description}</span>
-                </div>
+        <div className="rounded-2xl shadow-2xl p-8 bg-white">
+            <h2 className="text-2xl text-amber-900 font-bold mb-6">{primary_title}</h2> 
+            <div className="flex flex-col gap-4">
+                {contents.map((content, index) => (
+                    <div key={index} className="inline-flex gap-4 mb-2">
+                        <div className={`p-2 flex items-center rounded-lg ${bg_color}`}>
+                        {content.icon}
+                        </div>
+                        <div>
+                            <h3 className="font-bold text-gray-800">{content.secondary_title}</h3>
+                            <p className="text-gray-400 text-sm">{content.description}</p>
+                        </div>
+                    </div>
+                ))}
             </div>
         </div>
     )

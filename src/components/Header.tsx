@@ -2,8 +2,8 @@ import React from 'react'
 
 const Header = () => {
     return (
-        <header className='text-center p-8'>
-            <h1 className='space-x-4 text-5xl font-bold text-amber-900 mb-4'>
+        <header className='text-center p-8 mb-4'>
+            <h1 className='space-x-4 text-4xl md:text-5xl font-bold text-amber-900 mb-4'>
                 <span>🥖</span>
                 <span>Pain Express</span>
             </h1>
