@@ -1,28 +1,28 @@
 import Header from "./components/Header"
 import Section from "./components/Section";
-import { ShoppingCart, Home, Clock, MapPin, Bell, User, ChevronRight, Heart, Star, Package } from 'lucide-react';
+import { Clock, MapPin, Bell, User, Star, Package } from 'lucide-react';
 import CardList from "./components/CardList";
 import type { CardProps } from "./components/Card";
 import CTAButton from "./components/CTAButton";
 
-type ProductType = {
-  name : string;
-  price : string;
-  image : string;
-  popular? : boolean
-}
+// type ProductType = {
+//   name : string;
+//   price : string;
+//   image : string;
+//   popular? : boolean
+// }
 
 
 
 
 function App() {
 
-  const products : ProductType[] = [
-    { name: 'Baguette Tradition', price: '1.20€', image: '🥖', popular: true },
-    { name: 'Pain de Campagne', price: '3.50€', image: '🍞' },
-    { name: 'Croissant', price: '1.10€', image: '🥐', popular: true },
-    { name: 'Pain au Chocolat', price: '1.30€', image: '🥐' },
-  ];
+  // const products : ProductType[] = [
+  //   { name: 'Baguette Tradition', price: '1.20€', image: '🥖', popular: true },
+  //   { name: 'Pain de Campagne', price: '3.50€', image: '🍞' },
+  //   { name: 'Croissant', price: '1.10€', image: '🥐', popular: true },
+  //   { name: 'Pain au Chocolat', price: '1.30€', image: '🥐' },
+  // ];
 
   const cardInfos : CardProps[] = [
     {
